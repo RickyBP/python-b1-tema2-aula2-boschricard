@@ -47,10 +47,13 @@ Exemple:
 """
 
 
-def triangle_area_calculate(
-    base, height):
-    # Write here your code
-    pass
+def triangle_area_calculate(base, height):
+    # Comprovamos que la base y la altura sean números positivos
+    if base <= 0 or height <= 0:
+        raise ValueError("Base and height must be positive numbers")
+    # Calculamos el área del triángulo usando la fórmula: (base * altura) / 2
+    area = (base * height) / 2
+    return area
 
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta
