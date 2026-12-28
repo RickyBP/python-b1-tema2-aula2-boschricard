@@ -68,7 +68,20 @@ Exemple:
 
 def calculate_max_and_min(list_numbers):
     # Write here your code
-    pass
+    if not list_numbers:
+        raise ValueError("The list is empty.")
+    max_num = float('-inf')
+    min_num = float('inf')
+    for num in list_numbers:
+        if not isinstance(num, (int, float)):
+            raise TypeError("The list contains non-numeric values.")
+        if num > max_num:
+            max_num = num
+            print(f"Greater: {max_num}")
+        if num < min_num:
+            min_num = num
+            print(f"Lesser: {min_num}")
+    return min_num, max_num
 
 
 # Si quieres probar tu código, descomenta las siguientes líneas y ejecuta el script
